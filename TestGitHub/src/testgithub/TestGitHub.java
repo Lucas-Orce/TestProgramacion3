@@ -16,7 +16,6 @@ public class TestGitHub {
      */
     public static void main(String[] args) {
         
-        Alumno alumno = new Alumno();
         
     }
     
